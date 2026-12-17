@@ -29,3 +29,5 @@ Author
 Gautam Thakur
 Email: add your email
 <img width="1150" height="720" alt="Screenshot 2026-12-17 100156" src="https://github.com/user-attachments/assets/efd91e58-e5cb-4574-811f-f880f2087440" />
+<img width="933" height="467" alt="Screenshot 2026-12-17 132210" src="https://github.com/user-attachments/assets/ed3c3bb2-26b4-4dd3-b211-a07faf0db29c" />
+<img width="1306" height="681" alt="Screenshot 2026-12-17 132128" src="https://github.com/user-attachments/assets/5498fe7b-0c73-4092-9471-70babbd283d4" />
